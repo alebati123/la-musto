@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escuela Municipal de Artes Plásticas La Musto | Rosario</title>
+    
+    <!-- Meta tags SEO -->
+    <meta name="description" content="Sitio oficial de la Escuela Municipal de Artes Plásticas Manuel Musto de Rosario. Talleres públicos y gratuitos de cerámica, fotografía, diseño y artesanías en Barrio Saladillo.">
+    <meta name="keywords" content="Escuela La Musto, Escuela Municipal de Artes Plásticas, Manuel Musto, Rosario, Saladillo, talleres de arte, cerámica, fotografía, diseño, artesanías, arte público">
+    <meta name="author" content="Escuela Municipal de Artes Plásticas Manuel Musto">
+    
+    <!-- Favicon con isotipo La Musto -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='0,68 100,48 100,100 0,100' fill='%2315579C'/><polygon points='0,0 48,0 26,45 0,68' fill='%23D82A20'/><polygon points='48,0 100,0 100,48 68,44' fill='%23FFC800'/><path d='M 26,58 C 24,32 72,28 72,52 Z' fill='%236A2789'/></svg>">
+    
+    <!-- Google Fonts: Poppins + Caveat + Kalam -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Estilos de la aplicación -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- AVISO / PROMO BANNER SUPERIOR -->
+    <div class="top-announcement" id="top-announcement">
+        <div class="container announcement-content">
+            <span class="announcement-badge"><i class="fa-solid fa-sparkles"></i> Ciclo Lectivo 2026</span>
+            <span class="announcement-text">
+                <span class="announcement-desktop">Inscripciones abiertas a talleres de jóvenes y adultos • Escuela pública y gratuita • La escuela aporta todos los materiales</span>
+                <span class="announcement-mobile">Inscripciones abiertas • Talleres gratuitos</span>
+            </span>
+            <a href="#talleres" class="announcement-btn">Ver Talleres <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <!-- CABECERA & NAVBAR PRINCIPAL -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <!-- Logo Institucional Oficial La Musto -->
+            <a href="#bienvenidos" class="brand-logo" id="brand-logo-link" aria-label="Inicio La Musto">
+                <img src="assets/images/logo_header.png" alt="La Musto - Escuela Municipal de Artes Plásticas" class="header-official-logo">
+            </a>
+
+            <!-- Contenedor central: Buscador -->
+            <div class="header-search-box">
+                <div class="search-input-wrapper">
+                    <input type="text" id="header-search-input" placeholder="Búsqueda de talleres, materias o docentes..." autocomplete="off" aria-label="Búsqueda">
+                    <button class="search-submit-btn" id="search-submit-btn" aria-label="Buscar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+                <!-- Dropdown de resultados de búsqueda instantánea -->
+                <div class="search-results-dropdown" id="search-results-dropdown"></div>
+            </div>
+
+            <!-- Botón menú hamburguesa para móviles -->
+            <button class="mobile-toggle-btn" id="mobile-toggle-btn" aria-label="Abrir navegación móvil">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Menú de píldoras de navegación idéntico al diseño original -->
+            <nav class="nav-pills-container" id="nav-pills-container">
+                <ul class="nav-pills-list">
+                    <li>
+                        <a href="#bienvenidos" class="nav-pill pill-red active" data-nav="bienvenidos">
+                            <span>Bienvenidos</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#nuestra-familia" class="nav-pill pill-yellow" data-nav="nuestra-familia">
+                            <span>Nuestra Familia</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#talleres" class="nav-pill pill-purple" data-nav="talleres">
+                            <span>Talleres</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#recuerdos" class="nav-pill pill-blue" data-nav="recuerdos">
+                            <span>Recuerdos</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- ==========================================================================
+             SECCIÓN 1: BIENVENIDOS (HERO & INTRODUCCIÓN INSTITUCIONAL)
+             ========================================================================== -->
+        <section class="section-bienvenidos" id="bienvenidos">
+            <div class="container">
+                <!-- Fila Superior: Título Bienvenidos, botones y foto de fachada comunitaria -->
+                <div class="bienvenidos-top-grid">
+                    <div class="bienvenidos-text-col reveal-on-scroll">
+                        <h1 class="script-hero-title">Bienvenidos</h1>
+                        <h2 class="hero-subtitle-bold">Una casa que hacemos entre todos</h2>
+                        <p class="hero-lead-paragraph">
+                            Gente de todas las edades, les damos la bienvenida a esta casa grande que es escuela de arte y lugar de encuentro afectivo.
+                        </p>
+                        
+                        <!-- Botones de Acción Estilo Píldora Azul -->
+                        <div class="hero-action-buttons">
+                            <button class="btn-pill-blue open-schedules-modal-btn" id="btn-horarios-2026">
+                                <i class="fa-regular fa-clock"></i> HORARIOS TALLERES 2026
+                            </button>
+                            <a href="#contacto-ubicacion" class="btn-pill-blue" id="btn-encuentranos">
+                                <i class="fa-solid fa-location-dot"></i> ENCUÉNTRANOS AQUÍ
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Foto Comunitaria de Fachada de La Musto -->
+                    <div class="bienvenidos-photo-col reveal-on-scroll">
+                        <div class="facade-photo-card">
+                            <img src="assets/images/fachada.jpg" alt="Comunidad de Escuela Municipal de Artes Plásticas La Musto frente a la casona histórica" class="facade-img">
+                            <div class="photo-caption-badge">
+                                <span><i class="fa-solid fa-heart"></i> Sánchez de Bustamante 129 • Barrio Saladillo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fila Inferior: Manifiesto Pedagógico y Tarjeta Interactiva de Áreas -->
+                <div class="bienvenidos-lower-grid">
+                    <!-- Columna Izquierda: Filosofía amplia de la educación artística -->
+                    <div class="manifesto-col reveal-on-scroll">
+                        <div class="manifesto-logo-header">
+                            <span class="manifesto-script-logo">La Musto</span>
+                        </div>
+                        <div class="manifesto-body-text">
+                            <p>
+                                En la Musto pensamos la educación en arte de manera amplia, con propuestas para todas las edades. Hay talleres de iniciación en distintas disciplinas y otros que están pensados para gente que ya tiene un recorrido en la práctica artística.
+                            </p>
+                            <p>
+                                A veces los talleres salen de la escuela y van de visita a otros lugares.
+                            </p>
+                            <p>
+                                Los talleres están organizados por edades –desde los 4 a los 15 años– y –desde los 16 hacia delante. <strong>Nuestra escuela aporta todos los materiales y las herramientas de trabajo.</strong>
+                            </p>
+                        </div>
+                        
+                        <div class="manifesto-perks">
+                            <div class="perk-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>100% Pública y Gratuita</span>
+                            </div>
+                            <div class="perk-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Materiales Provistos</span>
+                            </div>
+                            <div class="perk-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Horno Cerámico a Leña Propio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Tarjeta de Identidad y Selector de Colores -->
+                    <div class="interactive-card-col reveal-on-scroll">
+                        <div class="pedagogy-interactive-card" id="pedagogy-card">
+                            <!-- Cabecera de la tarjeta: Solo Identidad -->
+                            <div class="card-identity-header">
+                                <span class="card-identity-badge"><i class="fa-solid fa-shapes"></i> Identidad</span>
+                            </div>
+
+                            <div class="emblem-interactive-container">
+                                <p class="emblem-interactive-instruction">
+                                    <i class="fa-solid fa-hand-pointer"></i> <strong>Seleccioná un color</strong> para desplegar la información y talleres de cada área:
+                                </p>
+
+                                <!-- Imagen Oficial del Emblema de Colores La Musto -->
+                                <div class="emblem-visual-wrapper" id="emblem-visual-wrapper">
+                                    <img src="assets/images/emblema_cuadrado.png" alt="Emblema geométrico oficial de colores La Musto" class="emblem-square-official" id="emblem-square-img">
+                                    <div class="emblem-hover-badge" id="emblem-hover-badge">
+                                        <span>Tocá un color</span>
+                                    </div>
+                                </div>
+
+                                <!-- Selector Individual de los 4 Colores -->
+                                <div class="colors-selection-grid" id="colors-selection-grid">
+                                    <button class="color-select-btn btn-color-rojo active" data-color="rojo">
+                                        <span class="color-indicator bg-rojo"></span>
+                                        <span class="color-btn-title">Rojo</span>
+                                        <span class="color-btn-sub">Cerámica</span>
+                                    </button>
+
+                                    <button class="color-select-btn btn-color-amarillo" data-color="amarillo">
+                                        <span class="color-indicator bg-amarillo"></span>
+                                        <span class="color-btn-title">Amarillo</span>
+                                        <span class="color-btn-sub">Diseño</span>
+                                    </button>
+
+                                    <button class="color-select-btn btn-color-purpura" data-color="purpura">
+                                        <span class="color-indicator bg-purpura"></span>
+                                        <span class="color-btn-title">Púrpura</span>
+                                        <span class="color-btn-sub">Artesanía</span>
+                                    </button>
+
+                                    <button class="color-select-btn btn-color-azul" data-color="azul">
+                                        <span class="color-indicator bg-azul"></span>
+                                        <span class="color-btn-title">Azul</span>
+                                        <span class="color-btn-sub">Fotografía</span>
+                                    </button>
+                                </div>
+
+                                <!-- Panel Desplegable Dinámico con Información Individual de Cada Color -->
+                                <div class="color-details-unfolded" id="color-details-unfolded">
+                                    <!-- Inyectado dinámicamente por script.js -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECCIÓN 2: NUESTRA FAMILIA (HISTORIA, MANUEL MUSTO Y COMUNIDAD)
+             ========================================================================== -->
+        <section class="section-familia" id="nuestra-familia">
+            <div class="container">
+                <div class="section-header-center reveal-on-scroll">
+                    <span class="section-category-tag tag-yellow">Nuestra Familia</span>
+                    <h2 class="section-heading-main">Una historia con raíces en Saladillo</h2>
+                    <p class="section-lead-max">
+                        Desde 1945, la casona y los jardines donados por el pintor Manuel Musto laten como punto de encuentro, creación colectiva y afecto intergeneracional.
+                    </p>
+                </div>
+
+                <div class="familia-content-grid">
+                    <!-- Tarjeta Biográfica de Manuel Musto -->
+                    <div class="familia-card reveal-on-scroll">
+                        <div class="familia-img-wrap">
+                            <img src="assets/images/manuel_musto.jpg" alt="Pintor Manuel Musto en su taller de Rosario" class="familia-img">
+                            <div class="familia-tag">El Legado</div>
+                        </div>
+                        <div class="familia-body">
+                            <h3>Manuel Musto (1893 - 1940)</h3>
+                            <p>
+                                Hijo dilecto del barrio Saladillo, pintor impresionista de la luz del Paraná y el paisaje suburbano. En su testamento legó su casona-taller, su huerta y sus bienes al Municipio de Rosario con una condición hermosa: que se convirtiera en una escuela de artes para las infancias, jóvenes y vecinos de la ciudad.
+                            </p>
+                            <div class="familia-highlight-box">
+                                <i class="fa-solid fa-quote-left"></i>
+                                <span>"Que los vecinos de mi querido barrio encuentren aquí una casa abierta a la belleza y la creación."</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pilares del Proyecto Educativo Musto -->
+                    <div class="familia-card reveal-on-scroll">
+                        <div class="familia-pillars-list">
+                            <div class="pillar-box">
+                                <div class="pillar-icon bg-red-soft">
+                                    <i class="fa-solid fa-paintbrush"></i>
+                                </div>
+                                <div class="pillar-info">
+                                    <h4>Modalidad Taller</h4>
+                                    <p>No creemos en recetas rígidas. La enseñanza se fundamenta en la prueba, el error fértil, la experimentación con la materia y el debate horizontal.</p>
+                                </div>
+                            </div>
+
+                            <div class="pillar-box">
+                                <div class="pillar-icon bg-yellow-soft">
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <div class="pillar-info">
+                                    <h4>Vínculo Intergeneracional</h4>
+                                    <p>Concurren desde niños de 4 años hasta personas de más de 80 años. La convivencia de diversas edades enriquece la mirada de todos.</p>
+                                </div>
+                            </div>
+
+                            <div class="pillar-box">
+                                <div class="pillar-icon bg-purple-soft">
+                                    <i class="fa-solid fa-box-open"></i>
+                                </div>
+                                <div class="pillar-info">
+                                    <h4>Materiales Provistos</h4>
+                                    <p>Para garantizar el acceso irrestricto a la educación pública, la Musto provee las arcillas, papeles, herramientas, esmaltes e insumos.</p>
+                                </div>
+                            </div>
+
+                            <div class="pillar-box">
+                                <div class="pillar-icon bg-blue-soft">
+                                    <i class="fa-solid fa-fire-burner"></i>
+                                </div>
+                                <div class="pillar-info">
+                                    <h4>Horno Cerámico Comunitario</h4>
+                                    <p>Contamos con hornos eléctricos y un histórico horno a leña en el patio, donde celebramos quemas participativas bajo las estrellas.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECCIÓN 3: TALLERES (CATÁLOGO COMPLETO DE ÁREAS - EXACTO A IMAGEN 3)
+             ========================================================================== -->
+        <section class="section-talleres" id="talleres">
+            <div class="container">
+                <!-- Encabezado Centrado idéntico a imagen 3 -->
+                <div class="talleres-header-block reveal-on-scroll">
+                    <h2 class="talleres-main-title">TALLERES PARA PERSONAS JÓVENES Y ADULTAS</h2>
+                    <div class="talleres-intro-paragraphs">
+                        <p>
+                            Si tenés más de 16 años, podés inscribirte en los talleres para personas jóvenes y adultas. Vas a encontrar aquí una verdadera alternativa educativa en el campo de las artes visuales.
+                        </p>
+                        <p>
+                            La oferta de talleres es amplia: algunos requieren un cursado de dos años, otros son anuales o cuatrimestrales. Hay además, seminarios de corta duración. Algunos talleres están agrupados en áreas.
+                        </p>
+                        <p>
+                            Cada área está compuesta por conjunto de cursos interrelacionados que brindan la oportunidad de una formación integral dentro de una especialidad.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Botones de Filtrado de Talleres por Disciplina -->
+                <div class="talleres-filter-tabs reveal-on-scroll">
+                    <button class="filter-chip active" data-filter="all">Todos los talleres</button>
+                    <button class="filter-chip chip-ceramica" data-filter="ceramica">Área Cerámica</button>
+                    <button class="filter-chip chip-fotografia" data-filter="fotografia">Área Fotografía</button>
+                    <button class="filter-chip chip-diseno" data-filter="diseno">Área Diseño</button>
+                    <button class="filter-chip chip-artesania" data-filter="artesania">Área Artesanía</button>
+                </div>
+
+                <!-- Grilla de las 4 Áreas Temáticas (Idéntica a Imagen 3) -->
+                <div class="areas-catalog-grid">
+                    
+                    <!-- ================= AREA 1: CERÁMICA (ROSA / ROJO) ================= -->
+                    <div class="area-card card-ceramica reveal-on-scroll" data-area-category="ceramica">
+                        <!-- Cabecera de Área: Símbolo rojo + La Musto + Título -->
+                        <div class="area-card-header">
+                            <div class="area-symbol-svg-wrap">
+                                <!-- Símbolo rojo superior de la escuela -->
+                                <svg viewBox="0 0 50 50" width="40" height="40" aria-hidden="true">
+                                    <polygon points="10,40 38,8 20,44" fill="#D82A20" />
+                                </svg>
+                            </div>
+                            <span class="area-script-logo">La Musto</span>
+                            <h3 class="area-name-heading">Área cerámica</h3>
+                        </div>
+
+                        <!-- Cursos / Talleres del Área Cerámica -->
+                        <div class="area-workshops-list">
+                            <!-- Taller 1 (Abre modal de Imagen 1) -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-red open-workshop-modal" data-workshop-id="terracota">
+                                    Un encuentro con la terracota y el fuego
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    Amasar la arcilla, producir un objeto y atravesar el proceso de la quema es una experiencia fuera del tiempo, nos conecta con nuestros antepasados y siembra futuros posibles.
+                                </p>
+                            </div>
+
+                            <!-- Taller 2 -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-red open-workshop-modal" data-workshop-id="raku">
+                                    Raku, breve e intenso
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    A partir de la realización de piezas simples con pastas que resistan el choque térmico, pondremos el énfasis en los procesos de horneados, acabados y esmaltes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ================= AREA 2: FOTOGRAFÍA (AZUL) ================= -->
+                    <div class="area-card card-fotografia reveal-on-scroll" data-area-category="fotografia">
+                        <!-- Cabecera de Área: Símbolo azul + La Musto + Título -->
+                        <div class="area-card-header">
+                            <div class="area-symbol-svg-wrap">
+                                <!-- Triángulo azul característico de fotografía -->
+                                <svg viewBox="0 0 50 50" width="40" height="40" aria-hidden="true">
+                                    <polygon points="5,42 45,18 45,42" fill="#15579C" />
+                                </svg>
+                            </div>
+                            <span class="area-script-logo">La Musto</span>
+                            <h3 class="area-name-heading">Área fotografía</h3>
+                        </div>
+
+                        <!-- Cursos / Talleres del Área Fotografía -->
+                        <div class="area-workshops-list">
+                            <!-- Taller 1 -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-blue open-workshop-modal" data-workshop-id="foto-digital">
+                                    Introducción a la fotografía digital
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    A través de consignas concretas investigaremos las partes de la cámara: encuadre, enfoque, ISO, diafragmas y velocidades, profundidad de campo. Fotometría. Sensores. Resolución. Nociones de archivo digital.
+                                </p>
+                            </div>
+
+                            <!-- Taller 2 -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-blue open-workshop-modal" data-workshop-id="foto-ensayo">
+                                    Ensayo fotográfico
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    Centrado en la producción de imágenes, el taller brinda las herramientas para el desarrollo de un proyecto en el que la organización de la narrativa es parte fundamental.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ================= AREA 3: DISEÑO (AMARILLO) ================= -->
+                    <div class="area-card card-diseno reveal-on-scroll" data-area-category="diseno">
+                        <!-- Cabecera de Área: Símbolo amarillo + La Musto + Título -->
+                        <div class="area-card-header">
+                            <div class="area-symbol-svg-wrap">
+                                <!-- Polígono amarillo característico de diseño -->
+                                <svg viewBox="0 0 50 50" width="40" height="40" aria-hidden="true">
+                                    <polygon points="12,10 42,10 38,38 18,32" fill="#FFC800" />
+                                </svg>
+                            </div>
+                            <span class="area-script-logo">La Musto</span>
+                            <h3 class="area-name-heading">Área diseño</h3>
+                        </div>
+
+                        <!-- Cursos / Talleres del Área Diseño -->
+                        <div class="area-workshops-list">
+                            <!-- Taller 1 -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-yellow open-workshop-modal" data-workshop-id="libro-objeto">
+                                    Libro objeto: estrella, túnel y más
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    Un taller práctico y experimental donde exploraremos el universo del libro-objeto como medio artístico. A través de la construcción de estructuras como el libro estrella, el libro túnel y otros formatos tridimensionales, cada estudiante descubrirá nuevas posibilidades narrativas en el cruce entre arte, diseño y escultura en papel.
+                                </p>
+                            </div>
+
+                            <!-- Taller 2 -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-yellow open-workshop-modal" data-workshop-id="geometria-cmyk">
+                                    Geometría en CMYK
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    Una invitación a descubrir el universo del color a través del juego y la geometría. En cada clase abordaremos una propuesta cromática diferente, construyendo un recorrido completo desde los tonos primarios hasta la sutileza de la isovalencia.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ================= AREA 4: ARTESANÍA (PÚRPURA / LILA) ================= -->
+                    <div class="area-card card-artesania reveal-on-scroll" data-area-category="artesania">
+                        <!-- Cabecera de Área: Símbolo púrpura + La Musto + Título -->
+                        <div class="area-card-header">
+                            <div class="area-symbol-svg-wrap">
+                                <!-- Cúpula / arco púrpura característico de artesanía -->
+                                <svg viewBox="0 0 50 50" width="40" height="40" aria-hidden="true">
+                                    <path d="M 12,38 C 10,18 40,16 38,38 Z" fill="#6A2789" />
+                                </svg>
+                            </div>
+                            <span class="area-script-logo">La Musto</span>
+                            <h3 class="area-name-heading">Área Artesanía</h3>
+                        </div>
+
+                        <!-- Cursos / Talleres del Área Artesanía -->
+                        <div class="area-workshops-list">
+                            <!-- Taller 1 -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-purple open-workshop-modal" data-workshop-id="filigrana">
+                                    Filigrana: relieves en papel
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    Taller práctico para aprender la técnica de filigrana. Durante un cuatrimestre trabajaremos sobre el plano ensamblando papel para crear composiciones con relieve y altura.
+                                </p>
+                            </div>
+
+                            <!-- Taller 2 -->
+                            <div class="workshop-item">
+                                <button class="workshop-pill-btn pill-btn-purple open-workshop-modal" data-workshop-id="textil-ceramica">
+                                    Contrapunto 1- Cerámica y textil
+                                </button>
+                                <p class="workshop-snippet-text">
+                                    El taller es una invitación a rastrear diálogos posibles entre dos materialidades, entre lo blando y lo duro, lo rígido y lo manipulable. Trataremos de encontrar aquello que establezca tanto contraste como armonía de estos supuestos opuestos, creando objetos que ronden entre lo utilitario y lo escultórico.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECCIÓN 4: RECUERDOS (GALERÍA DE MOMENTOS, QUEMAS Y MUESTRAS)
+             ========================================================================== -->
+        <section class="section-recuerdos" id="recuerdos">
+            <div class="container">
+                <div class="section-header-center reveal-on-scroll">
+                    <span class="section-category-tag tag-blue">Memoria Viva</span>
+                    <h2 class="section-heading-main">Recuerdos de la Musto</h2>
+                    <p class="section-lead-max">
+                        Un recorrido visual por las quemas a leña nocturnas, las muestras colectivas, los viajes y la calidez de nuestro patio histórico.
+                    </p>
+                </div>
+
+                <!-- Grilla Interactiva de Fotos de Recuerdos con Lightbox -->
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal-on-scroll" data-photo="assets/images/ceramica_fuego.jpg" data-caption="Quema comunitaria de cerámica a leña en el patio de la escuela">
+                        <img src="assets/images/ceramica_fuego.jpg" alt="Quema comunitaria a leña" class="gallery-thumb" loading="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Quema comunitaria de terracota</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-on-scroll" data-photo="assets/images/ceramica_vasijas.jpg" data-caption="Vasijas y cuencos modelados a mano por estudiantes de cerámica">
+                        <img src="assets/images/ceramica_vasijas.jpg" alt="Piezas de cerámica cocidas" class="gallery-thumb" loading="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Producción de cuencos y vasijas</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-on-scroll" data-photo="assets/images/fotografia_alumnos.jpg" data-caption="Salida fotográfica por el histórico barrio Saladillo">
+                        <img src="assets/images/fotografia_alumnos.jpg" alt="Estudiantes en salida fotográfica" class="gallery-thumb" loading="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Salida fotográfica por Saladillo</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-on-scroll" data-photo="assets/images/diseno_libros.jpg" data-caption="Muestra de libros estrella y libros túnel desplegables">
+                        <img src="assets/images/diseno_libros.jpg" alt="Libros-objeto y encuadernación artística" class="gallery-thumb" loading="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Taller de libro objeto</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-on-scroll" data-photo="assets/images/raku.jpg" data-caption="Extracción incandescente de piezas de rakú con tenazas">
+                        <img src="assets/images/raku.jpg" alt="Pieza de Rakú recién horneada" class="gallery-thumb" loading="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Jornada de Rakú y choque térmico</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-on-scroll" data-photo="assets/images/artesania_filigrana.jpg" data-caption="Composiciones tridimensionales en filigrana de papel">
+                        <img src="assets/images/artesania_filigrana.jpg" alt="Relieves de papel y filigrana" class="gallery-thumb" loading="lazy">
+                        <div class="gallery-overlay">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Filigrana y texturas textiles</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECCIÓN 5: UBICACIÓN, HORARIOS Y CONTACTO
+             ========================================================================== -->
+        <section class="section-contacto" id="contacto-ubicacion">
+            <div class="container">
+                <div class="contacto-grid">
+                    <!-- Información y Vías de Contacto -->
+                    <div class="contacto-info-col reveal-on-scroll">
+                        <span class="section-category-tag tag-red">Acercate</span>
+                        <h2 class="section-heading-main">Vení a conocer la Musto</h2>
+                        <p class="contacto-desc">
+                            Nuestras puertas están siempre abiertas para que recorras las aulas, conozcas a los docentes y te sumes a una comunidad artística pública y solidaria.
+                        </p>
+
+                        <div class="contacto-items-list">
+                            <div class="contacto-item">
+                                <div class="item-icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>Dirección</h4>
+                                    <p>Sánchez de Bustamante 129, S2000 Rosario, Santa Fe (Barrio Saladillo)</p>
+                                </div>
+                            </div>
+
+                            <div class="contacto-item">
+                                <div class="item-icon-circle"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <h4>Horarios de Atención Administrativa</h4>
+                                    <p>Lunes a viernes de 9:00 a 12:00 h y de 16:00 a 19:00 h</p>
+                                </div>
+                            </div>
+
+                            <div class="contacto-item">
+                                <div class="item-icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                                <div>
+                                    <h4>WhatsApp Oficial</h4>
+                                    <p><a href="https://wa.me/5493412675508" target="_blank" rel="noopener">54 9 341 267 - 5508</a> (Solo mensajes)</p>
+                                </div>
+                            </div>
+
+                            <div class="contacto-item">
+                                <div class="item-icon-circle"><i class="fa-regular fa-envelope"></i></div>
+                                <div>
+                                    <h4>Correo Electrónico</h4>
+                                    <p><a href="mailto:carteleramusto@gmail.com">carteleramusto@gmail.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contacto-item">
+                                <div class="item-icon-circle"><i class="fa-solid fa-bus"></i></div>
+                                <div>
+                                    <h4>Líneas de Colectivo que te acercan</h4>
+                                    <p>Líneas 142 (Negra y Roja), 143, 138, 139, 140.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario de Consulta / Mensaje Directo -->
+                    <div class="contacto-form-col reveal-on-scroll">
+                        <div class="form-card-container">
+                            <h3 class="form-title">Envianos tu consulta</h3>
+                            <p class="form-subtitle">¿Tenés dudas sobre inscripciones o materiales? Escribinos y el equipo te responderá a la brevedad.</p>
+                            
+                            <form id="contact-form" class="modern-contact-form">
+                                <div class="form-group-field">
+                                    <input type="text" id="contact-name" required placeholder=" ">
+                                    <label for="contact-name">Nombre y Apellido</label>
+                                    <span class="focus-bar"></span>
+                                </div>
+
+                                <div class="form-group-field">
+                                    <input type="email" id="contact-email" required placeholder=" ">
+                                    <label for="contact-email">Correo Electrónico</label>
+                                    <span class="focus-bar"></span>
+                                </div>
+
+                                <div class="form-group-field">
+                                    <input type="tel" id="contact-phone" placeholder=" ">
+                                    <label for="contact-phone">Teléfono / WhatsApp</label>
+                                    <span class="focus-bar"></span>
+                                </div>
+
+                                <div class="form-group-field">
+                                    <select id="contact-area" required>
+                                        <option value="" disabled selected hidden></option>
+                                        <option value="ceramica">Área Cerámica</option>
+                                        <option value="fotografia">Área Fotografía</option>
+                                        <option value="diseno">Área Diseño</option>
+                                        <option value="artesania">Área Artesanía</option>
+                                        <option value="infancias">Talleres para Niños y Jóvenes</option>
+                                        <option value="otra">Consulta general institucional</option>
+                                    </select>
+                                    <label for="contact-area" class="select-label">Taller o área de interés</label>
+                                    <span class="focus-bar"></span>
+                                </div>
+
+                                <div class="form-group-field">
+                                    <textarea id="contact-message" rows="4" required placeholder=" "></textarea>
+                                    <label for="contact-message">Tu mensaje o inquietud</label>
+                                    <span class="focus-bar"></span>
+                                </div>
+
+                                <button type="submit" class="btn-submit-message">
+                                    <span>Enviar Consulta</span> <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa embebido de Google Maps -->
+                <div class="map-embed-container reveal-on-scroll">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3346.734674720938!2d-60.6276229!3d-32.984428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b7ab4c7b653457%3A0xe10885fbf80e461b!2sS%C3%A1nchez%20de%20Bustamante%20129%2C%20S2000%20Rosario%2C%20Santa%20Fe!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar" 
+                        width="100%" 
+                        height="320" 
+                        style="border:0; border-radius: 16px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa de ubicación Escuela La Musto">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================================================
+         FOOTER INSTITUCIONAL (EXACTO A IMÁGENES 1, 2, 3, 4)
+         ========================================================================== -->
+    <footer class="main-footer" id="main-footer">
+        <div class="footer-container">
+            <!-- Bloque 1: Logo La Musto y Subtítulo en versión oscura -->
+            <div class="footer-brand-block">
+                <div class="footer-logo-row">
+                    <!-- Símbolo gráfico 4 colores -->
+                    <svg viewBox="0 0 100 100" width="46" height="46" aria-hidden="true">
+                        <clipPath id="footer-logo-clip">
+                            <rect width="100" height="100" rx="8" />
+                        </clipPath>
+                        <g clip-path="url(#footer-logo-clip)">
+                            <polygon points="0,68 100,48 100,100 0,100" fill="#15579C" />
+                            <polygon points="0,0 48,0 26,45 0,68" fill="#D82A20" />
+                            <polygon points="48,0 100,0 100,48 68,44" fill="#FFC800" />
+                            <path d="M 26,58 C 24,32 72,28 72,52 Z" fill="#6A2789" />
+                            <line x1="0" y1="68" x2="100" y2="48" stroke="#181818" stroke-width="4" />
+                            <line x1="48" y1="0" x2="38" y2="28" stroke="#181818" stroke-width="3" />
+                            <line x1="26" y1="45" x2="0" y2="68" stroke="#181818" stroke-width="3" />
+                        </g>
+                    </svg>
+                    <span class="footer-script-logo">La Musto</span>
+                </div>
+                <div class="footer-sub-text">
+                    Escuela Municipal de Artes Plásticas
+                </div>
+            </div>
+
+            <!-- Bloque 2: Dirección y Teléfono central -->
+            <div class="footer-center-block">
+                <p class="footer-address">
+                    Sánchez de Bustamente 129, S2000 Rosario, Santa Fe
+                </p>
+                <p class="footer-phone">
+                    <i class="fa-solid fa-phone"></i> 54 9 341 267 - 5508
+                </p>
+            </div>
+
+            <!-- Bloque 3: Canales Digitales y Redes -->
+            <div class="footer-social-block">
+                <div class="footer-email-row">
+                    <a href="mailto:carteleramusto@gmail.com" class="footer-link-item">
+                        <span>carteleramusto@gmail.com</span>
+                        <i class="fa-regular fa-envelope icon-social-box"></i>
+                    </a>
+                </div>
+                <div class="footer-instagram-row">
+                    <a href="https://instagram.com/escuela.lamusto" target="_blank" rel="noopener" class="footer-link-item">
+                        <span>@escuela.lamusto</span>
+                        <i class="fa-brands fa-instagram icon-social-box"></i>
+                    </a>
+                </div>
+                <div class="footer-facebook-row">
+                    <a href="https://facebook.com/escuelamusto" target="_blank" rel="noopener" class="footer-link-item" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f icon-social-round"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra legal inferior -->
+        <div class="footer-bottom-bar">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Escuela Municipal de Artes Plásticas Manuel Musto • Secretaría de Cultura y Educación • Municipalidad de Rosario</p>
+                <p class="footer-credits">Educación pública, gratuita e inclusiva · Desarrollado por <a href="https://alejandro-batistoni.web.app/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">Alejandro Batistoni</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+         MODAL 1: DETALLE DE TALLER (EXACTO A IMAGEN 1)
+         ========================================================================== -->
+    <div class="modal-backdrop" id="workshop-detail-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-window modal-workshop-pink" id="workshop-modal-window">
+            <!-- Botón de Cerrar Modal (X) -->
+            <button class="modal-close-trigger" id="workshop-modal-close" aria-label="Cerrar ventana">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Título Principal del Taller -->
+            <h2 class="workshop-modal-title" id="modal-workshop-title">Un encuentro con la terracota y el fuego</h2>
+
+            <!-- Fila de Metadatos y Datos Clave -->
+            <div class="workshop-meta-grid">
+                <div class="meta-item">
+                    <span class="meta-label">Docente:</span>
+                    <strong class="meta-value" id="modal-workshop-teacher">Fabiana Sacnun</strong>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Día y horario:</span>
+                    <strong class="meta-value" id="modal-workshop-schedule">viernes 24/7 de 15 a 19 h y viernes 31/7 de 10 a 18 h</strong>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Cupo:</span>
+                    <strong class="meta-value" id="modal-workshop-capacity">25</strong>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Requisitos:</span>
+                    <strong class="meta-value" id="modal-workshop-requirements">saber modelar arcilla</strong>
+                </div>
+            </div>
+
+            <!-- Cuerpo descriptivo del taller -->
+            <div class="workshop-modal-description" id="modal-workshop-desc">
+                <p>
+                    Amasar la arcilla, producir un objeto y atravesar el proceso de la quema es una experiencia fuera del tiempo, nos conecta con nuestros antepasados y siembra futuros posibles. La propuesta es abierta a la comunidad y se realizará en dos encuentros. Durante el primero se construirán pequeñas piezas de arcillas rojas mientras se analiza cómo se realizó ese tipo de cerámica en las culturas de pueblos originarios y cómo se ha resignificado en la actualidad. En el segundo encuentro, se realizará una quema a leña participativa de todas las piezas realizadas, en el horno de la escuela. Las piezas podrán ser retiradas la semana siguiente.
+                </p>
+            </div>
+
+            <!-- Dos Fotos en Paralelo del Taller -->
+            <div class="workshop-modal-photos">
+                <div class="modal-photo-item">
+                    <img src="assets/images/ceramica_fuego.jpg" id="modal-photo-1" alt="Quema a leña participativa" class="modal-img">
+                </div>
+                <div class="modal-photo-item">
+                    <img src="assets/images/ceramica_vasijas.jpg" id="modal-photo-2" alt="Vasijas de terracota roja modeladas a mano" class="modal-img">
+                </div>
+            </div>
+
+            <!-- Botones de Acción: Inscripción y Volver a Horarios si corresponde -->
+            <div class="workshop-modal-cta">
+                <button type="button" class="btn-back-to-schedules" id="btn-back-to-schedules" style="display: none;">
+                    <i class="fa-solid fa-arrow-left"></i> Volver a Horarios
+                </button>
+                <button class="btn-inscribete-aqui" id="btn-trigger-inscription">
+                    INSCRIBETE AQUI
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         MODAL 2: FORMULARIO MULTIPASO DE INSCRIPCIÓN (ESTILO CENTRO VALENCIANO)
+         ========================================================================== -->
+    <div class="modal-backdrop" id="enrollment-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-window modal-enrollment-clean">
+            <button class="modal-close-trigger" id="enrollment-modal-close" aria-label="Cerrar formulario de inscripción">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="enrollment-header">
+                <span class="enrollment-badge">Preinscripción Ciclo 2026</span>
+                <h3 class="enrollment-title">Inscripción a Talleres La Musto</h3>
+                <p class="enrollment-desc">Completá tus datos para asegurar tu vacante gratuita en los talleres de jóvenes y adultos.</p>
+            </div>
+
+            <!-- Indicador Visual de Pasos (Step Indicator) -->
+            <div class="step-progress-bar">
+                <div class="step-node active" data-step-indicator="1">
+                    <div class="step-bubble">1</div>
+                    <span class="step-title">Tus Datos</span>
+                </div>
+                <div class="step-connector" id="connector-1"></div>
+                <div class="step-node" data-step-indicator="2">
+                    <div class="step-bubble">2</div>
+                    <span class="step-title">Taller</span>
+                </div>
+                <div class="step-connector" id="connector-2"></div>
+                <div class="step-node" data-step-indicator="3">
+                    <div class="step-bubble">3</div>
+                    <span class="step-title">Comprobante</span>
+                </div>
+            </div>
+
+            <form id="enrollment-form">
+                <!-- PASO 1: DATOS PERSONALES -->
+                <div class="form-step-pane active" data-step-pane="1">
+                    <div class="form-fields-grid">
+                        <div class="form-group-field">
+                            <input type="text" id="reg-name" required placeholder=" ">
+                            <label for="reg-name">Nombre y Apellido *</label>
+                            <span class="focus-bar"></span>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="text" id="reg-dni" required placeholder=" ">
+                            <label for="reg-dni">DNI / Pasaporte *</label>
+                            <span class="focus-bar"></span>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="email" id="reg-email" required placeholder=" ">
+                            <label for="reg-email">Correo Electrónico *</label>
+                            <span class="focus-bar"></span>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="tel" id="reg-phone" required placeholder=" ">
+                            <label for="reg-phone">Teléfono / WhatsApp *</label>
+                            <span class="focus-bar"></span>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="number" id="reg-age" min="16" max="110" required placeholder=" ">
+                            <label for="reg-age">Edad (Mayor de 16 años) *</label>
+                            <span class="focus-bar"></span>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="text" id="reg-neighborhood" placeholder=" ">
+                            <label for="reg-neighborhood">Barrio / Localidad (Opcional)</label>
+                            <span class="focus-bar"></span>
+                        </div>
+                    </div>
+                    <div class="step-actions-footer">
+                        <button type="button" class="btn-step-next" id="btn-next-to-step-2">
+                            <span>Continuar</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PASO 2: SELECCIÓN DE TALLER & EXPERIENCIA -->
+                <div class="form-step-pane" data-step-pane="2">
+                    <div class="form-fields-grid">
+                        <div class="form-group-field full-width">
+                            <select id="reg-workshop-select" required>
+                                <option value="" disabled selected hidden></option>
+                                <optgroup label="Área Cerámica">
+                                    <option value="terracota">Un encuentro con la terracota y el fuego (Viernes 15h / 10h)</option>
+                                    <option value="raku">Raku, breve e intenso (Sábados 9 a 13h)</option>
+                                </optgroup>
+                                <optgroup label="Área Fotografía">
+                                    <option value="foto-digital">Introducción a la fotografía digital (Martes y Jueves 18h)</option>
+                                    <option value="foto-ensayo">Ensayo fotográfico (Miércoles 16h)</option>
+                                </optgroup>
+                                <optgroup label="Área Diseño">
+                                    <option value="libro-objeto">Libro objeto: estrella, túnel y más (Lunes 15h)</option>
+                                    <option value="geometria-cmyk">Geometría en CMYK (Jueves 17h)</option>
+                                </optgroup>
+                                <optgroup label="Área Artesanía">
+                                    <option value="filigrana">Filigrana: relieves en papel (Martes 15h)</option>
+                                    <option value="textil-ceramica">Contrapunto 1- Cerámica y textil (Viernes 16h)</option>
+                                </optgroup>
+                            </select>
+                            <label for="reg-workshop-select" class="select-label">Taller Elegido *</label>
+                            <span class="focus-bar"></span>
+                        </div>
+
+                        <div class="form-group-field full-width">
+                            <select id="reg-experience">
+                                <option value="inicial">Iniciación (No poseo experiencia previa)</option>
+                                <option value="intermedio">Intermedio (Hice cursos o talleres anteriormente)</option>
+                                <option value="avanzado">Avanzado (Desarrollo proyectos propios)</option>
+                            </select>
+                            <label for="reg-experience" class="select-label">Nivel de Conocimientos</label>
+                            <span class="focus-bar"></span>
+                        </div>
+
+                        <div class="form-group-field full-width">
+                            <textarea id="reg-motivation" rows="3" placeholder=" "></textarea>
+                            <label for="reg-motivation">¿Qué te motiva a sumarte a este taller? (Opcional)</label>
+                            <span class="focus-bar"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="step-actions-footer between">
+                        <button type="button" class="btn-step-prev" id="btn-back-to-step-1">
+                            <i class="fa-solid fa-arrow-left"></i> <span>Atrás</span>
+                        </button>
+                        <button type="submit" class="btn-step-next" id="btn-submit-enrollment">
+                            <span>Confirmar Inscripción</span> <i class="fa-solid fa-check"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PASO 3: CONFIRMACIÓN Y VOUCHER DIGITAL -->
+                <div class="form-step-pane" data-step-pane="3">
+                    <div class="success-voucher-card">
+                        <div class="voucher-stamp"><i class="fa-solid fa-circle-check"></i></div>
+                        <h4 class="voucher-title">¡Preinscripción Registrada con Éxito!</h4>
+                        <p class="voucher-sub">Tu lugar en la Escuela Municipal de Artes Plásticas La Musto está reservado.</p>
+                        
+                        <div class="voucher-details-box">
+                            <div class="voucher-row">
+                                <span>Número de Trámite:</span>
+                                <strong id="voucher-code">MUSTO-2026-7842</strong>
+                            </div>
+                            <div class="voucher-row">
+                                <span>Estudiante:</span>
+                                <strong id="voucher-student">Nombre y Apellido</strong>
+                            </div>
+                            <div class="voucher-row">
+                                <span>Taller Asignado:</span>
+                                <strong id="voucher-workshop">Taller Seleccionado</strong>
+                            </div>
+                            <div class="voucher-row">
+                                <span>Sede de Cursado:</span>
+                                <strong>Sánchez de Bustamante 129, Rosario</strong>
+                            </div>
+                            <div class="voucher-row">
+                                <span>Materiales:</span>
+                                <strong class="badge-free">100% Provistos por la Escuela</strong>
+                            </div>
+                        </div>
+
+                        <p class="voucher-note">
+                            Te enviamos una copia a tu correo electrónico con las indicaciones para el primer día de clase. Recordá traer ropa cómoda apta para ensuciar con arte.
+                        </p>
+
+                        <div class="voucher-buttons">
+                            <button type="button" class="btn-print-voucher" onclick="window.print()">
+                                <i class="fa-solid fa-print"></i> Imprimir Comprobante
+                            </button>
+                            <button type="button" class="btn-step-next" id="btn-finish-enrollment">
+                                Finalizar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         MODAL 3: GRILLA COMPLETA DE HORARIOS 2026
+         ========================================================================== -->
+    <div class="modal-backdrop" id="schedules-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-window modal-wide-clean">
+            <button class="modal-close-trigger" id="schedules-modal-close" aria-label="Cerrar horarios">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="schedules-header">
+                <span class="enrollment-badge">Ciclo Lectivo 2026</span>
+                <h3 class="enrollment-title">Horarios de Talleres de Jóvenes y Adultos</h3>
+                <p class="enrollment-desc">Todos los talleres se dictan en la sede de Sánchez de Bustamante 129, Rosario.</p>
+            </div>
+
+            <div class="table-responsive-wrapper">
+                <table class="schedules-table">
+                    <thead>
+                        <tr>
+                            <th>Área</th>
+                            <th>Taller</th>
+                            <th>Días y Horarios</th>
+                            <th>Docente</th>
+                            <th>Duración</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge-area badge-cer">Cerámica</span></td>
+                            <td><strong>Un encuentro con la terracota y el fuego</strong></td>
+                            <td>Viernes 24/7 (15 a 19 h) y 31/7 (10 a 18 h)</td>
+                            <td>Fabiana Sacnun</td>
+                            <td>Seminario Intensivo</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="terracota">Ver ficha</button></td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge-area badge-cer">Cerámica</span></td>
+                            <td><strong>Raku, breve e intenso</strong></td>
+                            <td>Sábados de 9:00 a 13:00 h</td>
+                            <td>Javier Carricajo</td>
+                            <td>Cuatrimestral</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="raku">Ver ficha</button></td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge-area badge-fot">Fotografía</span></td>
+                            <td><strong>Introducción a la fotografía digital</strong></td>
+                            <td>Martes y Jueves de 18:00 a 20:30 h</td>
+                            <td>Pablo Gómez</td>
+                            <td>Anual</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="foto-digital">Ver ficha</button></td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge-area badge-fot">Fotografía</span></td>
+                            <td><strong>Ensayo fotográfico</strong></td>
+                            <td>Miércoles de 16:00 a 19:00 h</td>
+                            <td>Andrea Ostera</td>
+                            <td>Anual</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="foto-ensayo">Ver ficha</button></td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge-area badge-dis">Diseño</span></td>
+                            <td><strong>Libro objeto: estrella, túnel y más</strong></td>
+                            <td>Lunes de 15:00 a 18:00 h</td>
+                            <td>Laura Glusman</td>
+                            <td>Cuatrimestral</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="libro-objeto">Ver ficha</button></td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge-area badge-dis">Diseño</span></td>
+                            <td><strong>Geometría en CMYK</strong></td>
+                            <td>Jueves de 17:00 a 20:00 h</td>
+                            <td>Carlos Herrera</td>
+                            <td>Cuatrimestral</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="geometria-cmyk">Ver ficha</button></td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge-area badge-art">Artesanía</span></td>
+                            <td><strong>Filigrana: relieves en papel</strong></td>
+                            <td>Martes de 15:00 a 18:00 h</td>
+                            <td>Mariana De Matteis</td>
+                            <td>Cuatrimestral</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="filigrana">Ver ficha</button></td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge-area badge-art">Artesanía</span></td>
+                            <td><strong>Contrapunto 1- Cerámica y textil</strong></td>
+                            <td>Viernes de 16:00 a 19:30 h</td>
+                            <td>Silvia Lenardón</td>
+                            <td>Cuatrimestral</td>
+                            <td><button class="table-btn-inscribe open-workshop-modal" data-workshop-id="textil-ceramica">Ver ficha</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         MODAL 4: LIGHTBOX PARA LA GALERÍA DE RECUERDOS
+         ========================================================================== -->
+    <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="lightbox-container">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar imagen grande">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img src="" alt="Recuerdo de La Musto ampliado" id="lightbox-img" class="lightbox-image">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATIONS FLOTANTES -->
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <!-- Scripts de la Aplicación -->
+    <script src="script.js"></script>
+</body>
+</html>
